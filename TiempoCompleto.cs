@@ -13,17 +13,17 @@ namespace Proyectofinal
     // herencia ':'
     public class TiempoCompleto : Empleado
         {
-            // 1. Atributo extra (solo tiempo completo tiene este bono)
+            // Atributo extra (solo tiempo completo tiene este bono)
             private double bonoDesempeño;
 
-            // 2. Propiedad (Getter/Setter)
+            // Propiedad (Getter/Setter)
             public double BonoDesempeño
             {
                 get { return bonoDesempeño; }
                 set { bonoDesempeño = value; }
             }
 
-            // 3. Métodos
+            // Métodos
 
             // override
             public override double CalcularSueldo()
