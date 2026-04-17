@@ -32,7 +32,7 @@ namespace Proyectofinal
 
             // Metodos 
 
-            // Aplicamos polimorfismo con 'override'
+            // Se aplica polimorfismo con 'override'
             public override double CalcularSueldo()
             {
                 return horasTrabajadas * tarifaPorHora;
@@ -41,7 +41,7 @@ namespace Proyectofinal
             //segundo metodo
             public string RegistrarHorasExtras(double horasExtra)
             {
-                horasTrabajadas += horasExtra; // Le sumamos las horas extra al total
+                horasTrabajadas += horasExtra; // Se suma las horas extra al total
                 return $"Se agregaron {horasExtra} horas extras al registro.";
             }
         }
