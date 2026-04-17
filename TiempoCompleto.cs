@@ -36,7 +36,7 @@ namespace Proyectofinal
             public string AsignarBonoPuntualidad()
             {
                 bonoDesempeño += 500;
-                return "¡Felicidades, eres el mejor de la chamba! Bono de puntualidad asignado";
+                return "¡Felicidades, eres el mejor, Bono de puntualidad asignado";
             }
         }
     
